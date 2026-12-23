@@ -2,13 +2,15 @@
 
 Thread: `1c2dda8e002b2b4b411d3fb4` · Date: 2026-12-23 · Status: **design only** (no Unity project, no code, no build).
 
+Repo: `teretzdev/scrapyard-circuit` (public), branch `main`.
+
 ## What this thread owns
 
 The **design, tuning numbers, and Unity prototype plan** for **Scrapyard Circuit**: a game from the user's Unity asset pack with three loops — **Junkyard → Garage → Arena** — and **Raids** that feed the mech parts needed for the arena. It does not include any earlier looter-shooter work.
 
 ## Deliverables in this repo
 
-- `design/SCRAPYARD_CIRCUIT_RAID_DESIGN.part1.md` … `part4.md` — the full design doc, version 0.2, sections 1–10. Run `design/assemble-design-doc.sh` to rebuild `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` byte-for-byte (1,392 lines, 100,769 bytes).
+- `design/SCRAPYARD_CIRCUIT_RAID_DESIGN.part1.md` … `part8.md` — the full design doc, version 0.2, sections 1–10. Run `design/assemble-design-doc.sh` to rebuild `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` byte-for-byte (1,392 lines, 100,769 bytes, sha256 `ac3d949496ec085ddae3cd41a5014d4c8274ff6371dea9defebc4cd541af7f75`).
 - `SESSION_LOG.md` — full session log: all user prompts, replies, decisions, checks.
 - `HANDOFF.md` — this file.
 - Full doc artifact (web): `/#artifact=01a2a254-0259-76de-b774-d714502c565a`, revision 11. It adds section 11 (work record).
@@ -54,7 +56,7 @@ The **design, tuning numbers, and Unity prototype plan** for **Scrapyard Circuit
 
 ## Integration priorities
 
-1. Pull the design doc parts and run `design/assemble-design-doc.sh` (or copy from the local path below) to get the one canonical doc.
+1. Pull the design doc parts and run `design/assemble-design-doc.sh` (or copy the local single file at `/workspace/chats/1c2dda8e002b2b4b411d3fb4/SCRAPYARD_CIRCUIT_RAID_DESIGN.md`) to get the one canonical doc.
 2. Adopt the three loops, rating formula, league gates, fuel/repair/wager numbers, and raid room/card/exfil rules as the Scrapyard Circuit data layer.
 3. Build Phase A first (Steps 1–4) as the first playable; then Phase B (Steps 5–9). Each step has numbers and tests in section 9.
 4. Reconcile with other "WS - …" / "1 - …" threads: where they touch the same systems (raid controller, save file, arena, map spots), use the numbers in section 10 and section 7 as the single set.
@@ -66,6 +68,6 @@ The **design, tuning numbers, and Unity prototype plan** for **Scrapyard Circuit
 - Section 1 line "Raid loop (contest). High risk, player against player." is unchanged and does not match "no network play" — flag for the build session.
 - All prototype numbers are starting points; tune with playtests.
 - The repair kit is assumed to work in every league (not yet tested).
-- The Mind/level list of rivals: 13 rivals named in Step 11; Step 2 builds only Rustfang.
-- The full doc is stored as 4 parts in the repo, not as one file; the single-file copy exists in this chat workspace only (see LOCAL ONLY in the reply).
+- Rival list: 13 rivals are named in Step 11; Step 2 builds only Rustfang.
+- The full doc is stored as 8 parts in the repo, not as one file; the single-file copy exists in this chat workspace only (LOCAL ONLY, path above).
 - Artifact work record (section 11) lives in the Freebuff document artifact, not in the markdown file; the repo copy of the design doc is sections 1–10 only.
