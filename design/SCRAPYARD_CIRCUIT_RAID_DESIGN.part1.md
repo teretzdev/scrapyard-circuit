@@ -258,19 +258,3 @@ Vaults and side rooms can go in any spot. The armory and motor pool columns show
 | Dungeon | 16 | 11 | 8 |
 | Klown Funhouse | 10 | 7 | 5 |
 
-**Raid variants.** Roll at mission start, 1 in 6 raids. 5 in 6 raids have no variant. The briefing adds one line: «Variant: …».
-
-- **Variant 1: 2 armories, 0 motor pools.**
-- **Variant 2: 2 secondary vaults.** All three vaults are at least 40 m apart. Side rooms: 1–3.
-- **Variant 3: 2 motor pools.** The hot exfil opens only at 15:00 and ignores the vault alarm.
-
-Keep the primary vault in every raid. It is the main event.
-
-**Example roll.** Raid 4471, Mecha Depot:
-
-- Primary vault: spot 7 (crane bay).
-- Secondary vault: spot 12 (office).
-- Armory: spot 3.
-- Motor pool: spot 9.
-- Side rooms: 1 (tool shed), 5 (supply cache), 11 (office safe).
-
