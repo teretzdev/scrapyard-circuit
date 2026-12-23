@@ -15,8 +15,8 @@ Scrapyard Circuit is built from the user's Unity asset pack. It has three loops 
 |---|---|
 | `HANDOFF.md` | Short handoff for the integration session that combines all "WS - …" and "1 - …" threads. |
 | `SESSION_LOG.md` | Full session log: every user prompt, reply, design decision, and check. |
-| `design/SCRAPYARD_CIRCUIT_RAID_DESIGN.part1.md` … `part4.md` | `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` v0.2 (sections 1–10) in 4 parts, split at section boundaries. |
-| `design/assemble-design-doc.sh` | Rebuilds `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` from the 4 parts, byte-for-byte. |
+| `design/SCRAPYARD_CIRCUIT_RAID_DESIGN.part1.md` … `part8.md` | `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` v0.2 (sections 1–10) in 8 parts, split at paragraph boundaries. |
+| `design/assemble-design-doc.sh` | Rebuilds `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` from the 8 parts, byte-for-byte. |
 
 ## Rebuild the single design file
 
