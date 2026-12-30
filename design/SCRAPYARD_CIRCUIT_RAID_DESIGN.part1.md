@@ -12,7 +12,7 @@ The arena pays scrap and prizes. The prizes let you reach higher leagues and dee
 The game has three loops, and they feed one ladder:
 
 - **Junkyard loop (gather).** Low risk. Scavenge junk for scrap, fuel, and common parts.
-- **Raid loop (contest).** High risk, player against player. Find cards, open loot rooms, and exfil with rare and epic parts and blueprints.
+- **Raid loop (contest).** High risk. Fight NPC raiders in a solo raid. Find cards, open loot rooms, and exfil with rare and epic parts and blueprints.
 - **Arena loop (prove).** Fight your built mech. Earn scrap, parts, and the next league.
 
 ```
@@ -127,7 +127,7 @@ Why the junkyard matters: it is the only safe income in the game. It pays for re
 
 ## 4. Loop 2: The Raid
 
-A raid is 18 minutes. You drop in on foot, loot, fight other players, and leave by exfil.
+A raid is 18 minutes. You drop in on foot, loot, fight NPC raiders, and leave by exfil.
 
 - **Entry cost:** 1 fuel cell.
 - **Goal:** parts for the mech, plus cards and blueprints.
@@ -257,4 +257,3 @@ Vaults and side rooms can go in any spot. The armory and motor pool columns show
 | Goblin Town | 14 | 10 | 6 |
 | Dungeon | 16 | 11 | 8 |
 | Klown Funhouse | 10 | 7 | 5 |
-
