@@ -257,3 +257,4 @@ Vaults and side rooms can go in any spot. The armory and motor pool columns show
 | Goblin Town | 14 | 10 | 6 |
 | Dungeon | 16 | 11 | 8 |
 | Klown Funhouse | 10 | 7 | 5 |
+
