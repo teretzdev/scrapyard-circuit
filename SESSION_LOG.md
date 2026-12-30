@@ -2,10 +2,10 @@
 
 - Chat folder / thread ID: `1c2dda8e002b2b4b411d3fb4`
 - Branch: `freebuff/1c2dda8e002b2b4b411d3fb4`
-- Range: 2026-12-23T05:04:54Z (first prompt) to 2026-12-23T16:36Z (packaging turn)
+- Range: 2026-12-23T05:04:54Z (first prompt) to 2026-12-30 (raid wording fix turn)
 - Mode: design documents only. No Unity project, no code, no runtime test, no build.
-- Main output: `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` (1,392 lines, 100,769 bytes, version 0.2).
-- Full document artifact: `01a2a254-0259-76de-b774-d714502c565a` ("Scrapyard Circuit — Game Design, Build Plan, and Work Record"), revision 11, link `/#artifact=01a2a254-0259-76de-b774-d714502c565a`.
+- Main output: `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` (1,393 lines, 100,876 bytes, version 0.2).
+- Full document artifact: `01a2a254-0259-76de-b774-d714502c565a` ("Scrapyard Circuit — Game Design, Build Plan, and Work Record"), revision 12, link `/#artifact=01a2a254-0259-76de-b774-d714502c565a`.
 
 ## 1. User prompts (verbatim, in order)
 
@@ -29,6 +29,7 @@
 18. **10:30:32** — "Help me decide the two open design questions for Scrapyard Circuit: should the hot exfil be in the first raid build or added later, and should the arena have player-against-player matches later or stay against rival pilots? Give your pick for each, with a short reason."
 19. **10:31:51** — "Write both picks into SCRAPYARD_CIRCUIT_RAID_DESIGN.md and the full doc artifact: keep the hot exfil in the first raid build, and keep the arena against rival pilots only. Close both open questions in section 10, check that sections 4.5 and 5 match, and update the work record in section 11."
 20. **16:34:30** — Packaging and handoff request: concise handoff summary for a separate integration session that combines all "WS - ..." and "1 - ..." threads into one unified game build; save a full session log; push project files and log to a public GitHub repo (or shared Google Drive); mark anything left local as LOCAL ONLY; reply in a fixed 500-word structure.
+21. **2026-12-30** — "Fix section 1 in the design doc so the raid loop wording matches the plan: it says 'player against player', but the prototype has NPC raiders and no network code. Make the text consistent in the markdown and the full doc artifact, and note the change in the work record."
 
 ## 2. Assistant responses (final replies, condensed)
 
@@ -45,6 +46,7 @@
 11. To prompt 18: picks — hot exfil stays in the first raid build; arena stays against rival pilots only; short reasons for each.
 12. To prompt 19: both picks written into `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` and the artifact (revision 11): section 4.5 states all 3 exfil types ship in Step 9; section 5 states rival pilots only, no player-against-player matches; Step 9 goal updated; section 10 renamed "Tuning numbers and resolved questions" with both questions resolved; section 11 work record updated (11.4 table, 11.8 check, new 11.10, 11.11 other open questions, 11.12 next steps). Verified with searches and reads: no stale open questions. One line left unchanged on purpose: section 1, "Raid loop (contest). High risk, player against player."
 13. To prompt 20 (this turn): saved this log, wrote `HANDOFF.md` and `README.md`, created public repo `teretzdev/scrapyard-circuit`, committed all files. The 100 KB design doc is stored as 8 part files that concatenate byte-for-byte into the original (see `design/assemble-design-doc.sh`).
+14. To prompt 21: section 1 now says "High risk. Fight NPC raiders in a solo raid."; section 4 says "fight NPC raiders"; section 10 gains a resolved line on solo raids and no network code. Artifact revision 12 adds work record 11.13 and updates 11.4, 11.8, and 11.11. `HANDOFF.md`, `README.md`, and this log updated; repo parts 1 and 8 updated and pushed.
 
 ## 3. Key tool outputs and checks
 
@@ -53,6 +55,7 @@
 - `code_search` after the final design edits found no stale `Open:` lines or open questions in the markdown; the only "player against player" text is section 1 (full-game description).
 - Artifact `artifact {action:"read", sinceRevision}` and block reads confirmed blocks 321, 360, 362 and searches ("Rival pilots only" in 6 blocks; "added later?" none).
 - No build, compile, or runtime test was run in this session: it is design only.
+- Raid wording fix (prompt 21): `code_search` after the edits found no `player against player` or `fight other players` in sections 1 and 4 or in parts 1 and 8. The phrase `player-against-player` remains only in the arena rule (rival pilots only). Artifact revision 12 confirmed by block reads. Doc rebuilt from parts: 1,393 lines, 100,876 bytes, sha256 `0cb0398a0b28ed9198f14b8f05de6a4af4a418f1cde45b94960e438919241532`.
 
 ## 4. Design decisions (carried into the handoff)
 
@@ -61,13 +64,14 @@
 - Fuel: 1 cell per raid or arena fight; overdrive costs 1 extra cell. Wagers 50/100/200/500 by league; win pays 2× the wager. Repairs 60/120/220/350 by league, or 1 repair kit.
 - Raid: 18 min; read the full rules in the design doc.
 - Decisions closed in the last design turn: hot exfil is in the first raid build (Phase B, Step 9); arena is rival pilots only, no player-against-player matches.
+- Raids are solo, against NPC raiders. The plan has no network code (section 1, section 4, section 10).
 - Head start: raiders spawn at the 6 points farthest from the primary vault door, ≥ 50 m away (~15 s).
 - Plan: Phase A Steps 1–4; Phase B Steps 5–9; Phase C Steps 10–14 + gate. Placeholder boxes only; one set of numbers across design and plan.
 - Open items left: all prototype numbers are starting points; the repair kit is assumed to work in every league.
 
 ## 5. Files in this thread
 
-- `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` — design doc, 1,392 lines, sections 1–10.
+- `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` — design doc, 1,393 lines, sections 1–10.
 - `SESSION_LOG.md` — this log.
 - `HANDOFF.md` — handoff summary for the integration session.
 - `README.md` — repo guide.
