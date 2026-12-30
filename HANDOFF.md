@@ -10,10 +10,10 @@ The **design, tuning numbers, and Unity prototype plan** for **Scrapyard Circuit
 
 ## Deliverables in this repo
 
-- `design/SCRAPYARD_CIRCUIT_RAID_DESIGN.part1.md` … `part8.md` — the full design doc, version 0.2, sections 1–10. Run `design/assemble-design-doc.sh` to rebuild `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` byte-for-byte (1,392 lines, 100,769 bytes, sha256 `ac3d949496ec085ddae3cd41a5014d4c8274ff6371dea9defebc4cd541af7f75`).
+- `design/SCRAPYARD_CIRCUIT_RAID_DESIGN.part1.md` … `part8.md` — the full design doc, version 0.2, sections 1–10. Run `design/assemble-design-doc.sh` to rebuild `SCRAPYARD_CIRCUIT_RAID_DESIGN.md` byte-for-byte (1,393 lines, 100,876 bytes, sha256 `0cb0398a0b28ed9198f14b8f05de6a4af4a418f1cde45b94960e438919241532`).
 - `SESSION_LOG.md` — full session log: all user prompts, replies, decisions, checks.
 - `HANDOFF.md` — this file.
-- Full doc artifact (web): `/#artifact=01a2a254-0259-76de-b774-d714502c565a`, revision 11. It adds section 11 (work record).
+- Full doc artifact (web): `/#artifact=01a2a254-0259-76de-b774-d714502c565a`, revision 12. It adds section 11 (work record).
 
 ## Core elements to retain
 
@@ -29,7 +29,7 @@ The **design, tuning numbers, and Unity prototype plan** for **Scrapyard Circuit
   - Head start: raiders spawn at the 6 candidate points farthest from the primary vault door, ≥ 50 m (about 15 s; Step 7 stopwatch at 5 m/s ≥ 10 s).
   - Exfil (all 3 types ship in the first raid build, Step 9): Standard 03:00–15:00, 10 s channel; Quiet all raid, 15 s, no ping; Hot opens on primary vault open or at 12:00, 10 s channel, 10 s map ping on channel start. Leaving the zone or taking damage resets the channel.
   - Raid variants, 1 in 6 raids: V1 2 armories / 0 motor pools; V2 2 secondary vaults; V3 2 motor pools and hot exfil only at 15:00.
-  - Raid loop is **player against player** in concept, but the build plan has no network code (see gaps).
+  - Raid loop is **solo, against NPC raiders**. The build plan has no network code.
 - **Arena (closed decision):** rival pilots only, no player-against-player matches. 1v1, 3:00 clock, no respawns, no healing, draw at equal health percent. Overdrive (optional, 1 extra fuel cell, R, 4 s) stays out of the first build.
 - **Economy:** fuel 1 cell per raid/arena fight; wagers 50/100/200/500 by league, win pays 2×; repairs 60/120/220/350 scrap or 1 repair kit; crafting 200 / 250 / 500 scrap for U / R / E.
 - **Build order and style:** placeholder boxes only; one material per role; tier colors C grey, U green, R blue, E purple; TextMeshPro + Input System; save JSON at `Application.persistentDataPath/save.json`.
@@ -64,8 +64,7 @@ The **design, tuning numbers, and Unity prototype plan** for **Scrapyard Circuit
 ## Gaps and risks
 
 - **Design only:** no Unity project, scripts, scenes, assets, or prefabs exist in this thread.
-- **No network code is planned,** yet the raid loop is described as player against player (section 1). The prototype plan is single-player with NPC raiders. The integration session must decide how player raids are built or reword section 1.
-- Section 1 line "Raid loop (contest). High risk, player against player." is unchanged and does not match "no network play" — flag for the build session.
+- **No network code is planned.** Raids are solo, against NPC raiders (sections 1 and 4). Player against player is not part of the design.
 - All prototype numbers are starting points; tune with playtests.
 - The repair kit is assumed to work in every league (not yet tested).
 - Rival list: 13 rivals are named in Step 11; Step 2 builds only Rustfang.

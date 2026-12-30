@@ -22,11 +22,11 @@ Scrapyard Circuit is built from the user's Unity asset pack. It has three loops 
 
 ```bash
 bash design/assemble-design-doc.sh
-# writes ./SCRAPYARD_CIRCUIT_RAID_DESIGN.md (1,392 lines, 100,769 bytes)
+# writes ./SCRAPYARD_CIRCUIT_RAID_DESIGN.md (1,393 lines, 100,876 bytes)
 ```
 
 ## Status
 
 Design only. No Unity project, code, scenes, or assets were made in this thread. No build or test was run.
 
-The full document artifact (design + plan + section 11 work record) is the Freebuff doc `01a2a254-0259-76de-b774-d714502c565a`, revision 11.
+The full document artifact (design + plan + section 11 work record) is the Freebuff doc `01a2a254-0259-76de-b774-d714502c565a`, revision 12.
