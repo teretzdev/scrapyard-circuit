@@ -149,5 +149,6 @@ Start a new save. Use no debug keys. One sitting must reach all of this without 
 - Arena clock: 3:00. Heat lock at 100%, unlock at 40%. Arena pit: 70 m across.
 - Resolved (Step 9): the hot exfil stays in the first raid build (Phase B). It uses the same zone, clock, and channel code as the other two exfils. The map traits and Variant 3 also use it.
 - Resolved (section 5): the arena stays against rival pilots only. It has no player-against-player matches. The plan has no network play, and all wagers and repairs stay tied to rival fights.
+- Resolved (sections 1 and 4): raids are solo, against NPC raiders. The plan has no network code.
 - Resolved in Step 13: a blueprint unlocks the part, and the craft costs scrap (Rare 250, Epic 500).
 - Resolved in Step 7: the vault head start fits the 90 × 90 m maps. Raiders spawn at least 50 m from the primary vault door.
